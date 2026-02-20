@@ -1,0 +1,132 @@
+html,
+body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    font-family: 'Inter', sans-serif;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+
+    background-image: url("img/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.items {
+    width: 1540px;
+    height: 1038px;
+    position: relative;
+    transform-origin: center center;
+}
+
+
+.date,
+.label,
+.single-text {
+    color: #FF0000;
+    font-size: 24px;
+    font-weight: 400;
+    word-wrap: break-word;
+    text-align: center;
+}
+
+
+.date,
+.label {
+    transition: transform 100s linear;
+    transform-origin: center;
+}
+
+
+body.time-passing .date,
+body.time-passing .label {
+    transform: scale(8);
+}
+
+
+.item {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.item img {
+    border: 2px solid #FF0000;
+    transition: opacity 60s linear;
+}
+
+body.time-passing .item img {
+    opacity: 0;
+}
+
+
+.peachmogul {
+    left: 159px;
+    top: 516px;
+    gap: 13px;
+}
+
+.gochujang {
+    left: 389px;
+    top: 645px;
+    gap: 15px;
+}
+
+.yogurt {
+    left: 642px;
+    top: 645px;
+    gap: 16px;
+}
+
+.cornsreddit {
+    left: 896px;
+    top: 645px;
+    gap: 14px;
+}
+
+.hotsauce {
+    left: 1180px;
+    top: 519px;
+    gap: 8px;
+}
+
+.bread {
+    left: 385px;
+    top: 183px;
+    gap: 16px;
+}
+
+.strawberryjam {
+    left: 132px;
+    top: 123px;
+    gap: 23px;
+}
+
+.salad {
+    left: 620px;
+    top: 183px;
+    gap: 8px;
+}
+
+.milk {
+    left: 849px;
+    top: 42px;
+    gap: 9px;
+}
+
+.chilli {
+    left: 1133px;
+    top: 69px;
+    gap: 6px;
+}

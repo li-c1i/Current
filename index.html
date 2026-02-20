@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Layout</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap" rel="stylesheet">
+
+</head>
+
+<script>
+    function scaleItems() {
+        const items = document.querySelector('.items');
+
+        const designWidth = 1540;
+        const designHeight = 1038;
+
+        const scaleX = window.innerWidth / designWidth;
+        const scaleY = window.innerHeight / designHeight;
+
+        const scale = Math.min(scaleX, scaleY);
+
+        items.style.position = "absolute";
+        items.style.top = "50%";
+        items.style.left = "50%";
+        items.style.transformOrigin = "center center";
+        items.style.transform = `translate(-50%, -50%) scale(${scale})`;
+    }
+
+    window.addEventListener('resize', scaleItems);
+    window.addEventListener('load', scaleItems);
+</script>
+
+
+
+<body>
+
+
+    <div class="wrapper">
+
+
+
+        <div class="container">
+
+            <div class="items">
+
+                <div class="item strawberryjam">
+                    <div class="date">09/26/2026<br>G270 00:25</div>
+                    <img src="img/strawberryjam.webp" alt="strawberryjam">
+                    <div class="label">Strawberry jam</div>
+                </div>
+
+                <div class="item bread">
+                    <div class="date">09/26/2026<br>G270 00:25</div>
+                    <img src="img/bread.webp" alt="bread">
+                    <div class="label">Bread</div>
+                </div>
+
+                <div class="item salad">
+                    <div class="date">2025.7.3 PBW</div>
+                    <img src="img/salad.webp" alt="salad">
+                    <div class="label">Salad</div>
+                </div>
+
+                <div class="item milk">
+                    <div class="date">04 MAR 2026<br>2:00 ESL1 36-4016</div>
+                    <img src="img/milk.webp" alt="milk">
+                    <div class="label">Milk</div>
+                </div>
+
+                <div class="item chilli">
+                    <div class="date">JAN-15-2026</div>
+                    <img src="img/chilli.webp" alt="chilli">
+                    <div class="label">Chilli</div>
+                </div>
+
+
+
+
+
+                <div class="item peachmogul">
+                    <div class="date">03.23.2027</div>
+                    <img src="img/mogul.webp" alt="peachmogul">
+                    <div class="label">Peach mogul</div>
+                </div>
+
+                <div class="item gochujang">
+                    <div class="date">2025.06.03</div>
+                    <img src="img/gochujung.webp" alt="gochujang">
+                    <div class="label">Gochujang</div>
+                </div>
+
+                <div class="item yogurt">
+                    <div class="date">2026.1.31</div>
+                    <img src="img/yogurt.webp" alt="yogurt">
+                    <div class="label">Yogurt</div>
+                </div>
+
+                <div class="item cornsreddit">
+                    <div class="date">2025.1.20</div>
+                    <img src="img/corn.png" alt="cornsreddit">
+                    <div class="label">Corns & reddit</div>
+                </div>
+
+                <div class="item hotsauce">
+                    <div class="date">2025.09.03</div>
+                    <img src="img/hotsauce.webp" alt="hotsauce">
+                    <div class="label">Hot sauce</div>
+                </div>
+
+            </div>
+
+            <script>
+                window.addEventListener("load", () => {
+                    setTimeout(() => {
+                        document.body.classList.add("time-passing");
+                    }, 100);
+                });
+            </script>
+
+            <audio id="bgSound" loop>
+                <source src="sound.m4a" type="audio/mp4">
+            </audio>
+
+            <script>
+                window.addEventListener("click", function startAudio() {
+                    const audio = document.getElementById("bgSound");
+                    audio.play();
+                    window.removeEventListener("click", startAudio);
+                });
+            </script>
+
+
+</body>
+
+</html>
